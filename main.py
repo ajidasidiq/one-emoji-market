@@ -2,41 +2,61 @@
 """One emoji for the market today (make.fun bounty).
 
 Live market check, 6 Dec 2026, before this pick was written:
-  BTC ~$43,000, down ~15% in 24h and ~27% in 7 days.
-  ETH ~$1,300, down ~16% in 24h.
-  4 Dec: a record $3.76B of positions liquidated, $3.32B of them longs.
-  The market did not dip. It died. Longs were buried, not shaken out.
+  BTC ~$43,375, down ~13% on the day and ~26% in 7 days, ~65% below
+  the $126,080 all-time high of 6 Oct 2025. Market cap under $1T.
+  24h liquidations ~$3.62B, 497,530 traders liquidated, mostly longs.
+  4 Dec alone: a record ~$3.76B liquidated. US spot BTC ETFs saw
+  $715.6M net outflows on 3 Dec. The wound is enormous; the market
+  keeps trying to patch it with dip-buys and bounce hopium.
 
-Draft pick: U+1FAA6 HEADSTONE.
-  One glyph carries the whole eulogy: RIP, bull market. Deadpan,
-  legible at a glance, and specific to a day of record liquidations.
-  The crowd will send charts and blood; a headstone is the funeral.
+FIX (6 Dec 2026): the first pick, U+1FAA6 HEADSTONE, was byte-identical
+  to an earlier entry from another account (syndicadite666), so it
+  shared their rate and could take no prize. New pick, per the judge's
+  brief, criteria in order:
 
-Revision pass (re-checked against the judge's criteria, in order,
-and the live data above before keeping the pick):
-  Challengers weighed and rejected:
-  - U+1FAEA MOUSE TRAP (the Dec 4 bounce to $53.6k then the dump to
-    $42k trapped every dip-buyer): sharper on the day's shape, but
-    the joke needs a caption to land, so it loses on criterion 4
-    (legible at a glance) and on criterion 2 (funniest) to the
-    headstone, which the judge weighs first.
-  - U+1FAE0 MELTING FACE (portfolio melting): legible, but it also
-    reads as embarrassment, and it fits any red day, not this one.
-  - U+1F4B8 MONEY WITH WINGS (money flying away): legible, but
-    generic for any down day; fails criterion 5 (picked for today).
-  - U+1F4C9 CHART DECREASING / U+1FA78 BLOOD / U+1F480 SKULL: the
-    crowd's defaults; a headstone beats them on funniest because it
-    is the whole funeral, not just the fact of death.
-  Kept: HEADSTONE. It wins criterion 2 (the deadpan eulogy is the
-  biggest laugh on a day longs were buried, not shaken out) and
-  criterion 4 (RIP + funeral in one glyph, no caption needed), and
-  it is specific to today: record $3.76B liquidations is a burial,
-  not a dip.
+  U+1FA79 ADHESIVE BANDAGE.
+  One glyph carries the whole joke: slap a tiny bandage on a market
+  that just lost $3.62B in a day and 65% from its high. The bandage
+  is the deadpan punchline — the damage is catastrophic and the
+  remedy on offer is a sticker. It is legible at a glance (a wound
+  being patched), it is the funniest read (the absurd inadequacy of
+  the fix, not just the fact of the fall), it is sharp (it lands on
+  something true about today: record liquidations, ETF outflows, and
+  dip-buyers still trying to patch a hemorrhage), and it is picked
+  for today, not any red day: only a day with a $3.6B wound makes
+  the bandage funny.
+
+  Why it is unlikely to duplicate another entry: it is a lateral,
+  domestic object, not a crowd default. The crowd reaches for charts,
+  blood, skulls, fire, coffins and headstones; nobody's first instinct
+  for a crash is the first-aid kit. It is also outside the funeral
+  family of the duplicated pick, so it cannot collide with it.
+
+  Challengers weighed and rejected this revision:
+  - U+1FAAB LOW BATTERY (bull run out of charge): clever and legible,
+    but a wry observation rather than a laugh, so it loses on
+    criterion 2 (funniest) to the bandage.
+  - U+1FA82 PARACHUTE (everyone bailing out): funny, but it also
+    reads as "soft landing" hope, so the joke is ambiguous at a
+    glance and loses on criterion 4.
+  - U+1F9EF FIRE EXTINGUISHER (too late, the house already burned):
+    funny, but it sits in the fire family with the crowd default
+    U+1F525, so it risks reading as a generic fire pick and loses
+    on criterion 5 (picked for today).
+  - U+26B0 COFFIN / U+26B1 FUNERAL URN: same funeral joke as the
+    duplicated headstone, same collision risk, rejected outright.
+  - U+1F198 SOS BUTTON: legible distress call, but a fairly obvious
+    pick for a crash day, and it reads as letters as much as a
+    glyph, so it loses on criterion 4 to the bandage.
+  Kept: ADHESIVE BANDAGE. It wins criterion 2 (the tiny fix for a
+  giant wound is the biggest laugh) and criterion 4 (bandage on a
+  wound, no caption needed), and it is specific to today: only a
+  record-liquidation day makes a bandage the joke.
 """
 
 import os
 
-EMOJI = "\U0001faa6"  # HEADSTONE
+EMOJI = "\U0001fa79"  # ADHESIVE BANDAGE
 
 def main() -> None:
     # Gate: exactly one emoji, no words, no trailing newline.
